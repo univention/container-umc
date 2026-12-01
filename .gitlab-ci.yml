@@ -4,7 +4,7 @@
 ---
 include:
   - project: "univention/dev/nubus-for-k8s/common-ci"
-    ref: "v1.72.1"
+    ref: "v1.73.1"
     file:
       - "defaults/stages.yaml"
       - "defaults/nubus-workflow.yaml"
@@ -19,14 +19,14 @@ include:
 
   # Copy the pinned upstream Traefik image into the registry that helm/umc-server pulls from.
   # Renovate bumps this pin together with proxy.image.tag (Traefik group in renovate.json5).
-  - component: "$CI_SERVER_FQDN/univention/dev/tooling/ci-components/mirror-image@2.27.1"
+  - component: "$CI_SERVER_FQDN/univention/dev/tooling/ci-components/mirror-image@2.29.0"
     inputs:
       # Traefik Labs' own build. Docker republishes library/traefik tags under new digests, which the mirror refuses.
       source: "ghcr.io/traefik/traefik"
       tag: "v3.8.0"
       digest: "sha256:cd3078e07dfe0c551b1df6fca2697c52f35da0a18c7bd81da4d3b1f012405098"
       destination: "artifacts.software-univention.de/library/traefik"
-  - component: "$CI_SERVER_FQDN/univention/dev/nubus-for-k8s/common-ci/vul-man@v1.72.1"
+  - component: "$CI_SERVER_FQDN/univention/dev/nubus-for-k8s/common-ci/vul-man@v1.73.1"
 
 variables:
   RENOVATE_USER_ID: "1393"
@@ -106,7 +106,7 @@ sonarqube:
 test-chart-umc-gateway:
   stage: test
   needs: []
-  image: "gitregistry.knut.univention.de/univention/dev/nubus-for-k8s/common-helm/testrunner:0.29.25@sha256:ad501511d7b3ede40c1f42fc57f48838f57ba104a432934fc4925fe0d4c53088"
+  image: "gitregistry.knut.univention.de/univention/dev/nubus-for-k8s/common-helm/testrunner:0.30.1@sha256:c11f2d5210be69da131df071a442bfef55ff5892734b33718523579a74193602"
   script:
     - helm dep build helm/umc-gateway
     - pytest -W error tests/chart/umc-gateway
@@ -114,7 +114,7 @@ test-chart-umc-gateway:
 test-chart-umc-server:
   stage: test
   needs: []
-  image: "gitregistry.knut.univention.de/univention/dev/nubus-for-k8s/common-helm/testrunner:0.29.25@sha256:ad501511d7b3ede40c1f42fc57f48838f57ba104a432934fc4925fe0d4c53088"
+  image: "gitregistry.knut.univention.de/univention/dev/nubus-for-k8s/common-helm/testrunner:0.30.1@sha256:c11f2d5210be69da131df071a442bfef55ff5892734b33718523579a74193602"
   script:
     # Required for the bundled charts
     - helm repo add bitnami https://charts.bitnami.com/bitnami
