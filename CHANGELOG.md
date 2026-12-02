@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.62.5](https://git.knut.univention.de/univention/dev/nubus-for-k8s/umc/compare/v0.62.4...v0.62.5) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** Update nubus-common Docker tag to v0.30.1 ([ddaea52](https://git.knut.univention.de/univention/dev/nubus-for-k8s/umc/commit/ddaea525958e99f91ebd6e9e727a1c7e272837a0)), closes [#0](https://git.knut.univention.de/univention/dev/nubus-for-k8s/umc/issues/0)
+
 ## [0.62.4](https://git.knut.univention.de/univention/dev/nubus-for-k8s/umc/compare/v0.62.3...v0.62.4) (2026-11-24)
 
 
