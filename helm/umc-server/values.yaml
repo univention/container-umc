@@ -513,7 +513,7 @@ memcached:
     # -- Memcached image repository.
     repository: "nubus/images/memcached"
     # -- Memcached image tag.
-    tag: "0.1.18@sha256:69b7190084b0b49ea635429b09ca7c087dc929eaa609ca3d39a5b68679b35fba"
+    tag: "0.1.19@sha256:f94a4ae6bd037e54ab0a5d1f7c4d94628ff47c47ff38a24ee30339c10e90dc3e"
     # -- Memcached image pull policy.
     pullPolicy: null
   # -- Container port for memcached. This parameter is only used by the bundled memcached.

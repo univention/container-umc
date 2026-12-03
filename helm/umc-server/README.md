@@ -763,7 +763,7 @@ true
     "pullPolicy": null,
     "registry": null,
     "repository": "nubus/images/memcached",
-    "tag": "0.1.18@sha256:69b7190084b0b49ea635429b09ca7c087dc929eaa609ca3d39a5b68679b35fba"
+    "tag": "0.1.19@sha256:f94a4ae6bd037e54ab0a5d1f7c4d94628ff47c47ff38a24ee30339c10e90dc3e"
   },
   "livenessProbe": {
     "enabled": true,
@@ -1048,7 +1048,7 @@ true
   "pullPolicy": null,
   "registry": null,
   "repository": "nubus/images/memcached",
-  "tag": "0.1.18@sha256:69b7190084b0b49ea635429b09ca7c087dc929eaa609ca3d39a5b68679b35fba"
+  "tag": "0.1.19@sha256:f94a4ae6bd037e54ab0a5d1f7c4d94628ff47c47ff38a24ee30339c10e90dc3e"
 }
 </pre>
 </td>
@@ -1085,7 +1085,7 @@ null
 			<td>memcached.image.tag</td>
 			<td>string</td>
 			<td><pre lang="json">
-"0.1.18@sha256:69b7190084b0b49ea635429b09ca7c087dc929eaa609ca3d39a5b68679b35fba"
+"0.1.19@sha256:f94a4ae6bd037e54ab0a5d1f7c4d94628ff47c47ff38a24ee30339c10e90dc3e"
 </pre>
 </td>
 			<td>Memcached image tag.</td>
