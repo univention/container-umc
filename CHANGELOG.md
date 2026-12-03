@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.62.6](https://git.knut.univention.de/univention/dev/nubus-for-k8s/umc/compare/v0.62.5...v0.62.6) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** Update Base Image ([0137518](https://git.knut.univention.de/univention/dev/nubus-for-k8s/umc/commit/01375187ead8a81d6811650622e4ab445f8e8f76)), closes [#0](https://git.knut.univention.de/univention/dev/nubus-for-k8s/umc/issues/0)
+
 ## [0.62.5](https://git.knut.univention.de/univention/dev/nubus-for-k8s/umc/compare/v0.62.4...v0.62.5) (2026-12-02)
 
 
