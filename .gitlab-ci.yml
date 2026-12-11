@@ -23,8 +23,8 @@ include:
     inputs:
       # Traefik Labs' own build. Docker republishes library/traefik tags under new digests, which the mirror refuses.
       source: "ghcr.io/traefik/traefik"
-      tag: "v3.8.1"
-      digest: "sha256:e7db1d52872c35deece0a5094549bd49ff8f63f940b88b92b9fc6a48a80c729a"
+      tag: "v3.8.2"
+      digest: "sha256:72627d0bb6cf903d5bf83bc5c7ed623172b1d1abc3dd750cc00fb8f6890fe531"
       destination: "artifacts.software-univention.de/library/traefik"
   - component: "$CI_SERVER_FQDN/univention/dev/nubus-for-k8s/common-ci/vul-man@v1.74.0"
 
