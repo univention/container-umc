@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.62.8](https://git.knut.univention.de/univention/dev/nubus-for-k8s/umc/compare/v0.62.7...v0.62.8) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** Update ghcr.io/traefik/traefik Docker tag to v3.8.2 ([feac2d4](https://git.knut.univention.de/univention/dev/nubus-for-k8s/umc/commit/feac2d454de8d9a2e232877dd75bcd2f7d1d33e0)), closes [#0](https://git.knut.univention.de/univention/dev/nubus-for-k8s/umc/issues/0)
+
 ## [0.62.7](https://git.knut.univention.de/univention/dev/nubus-for-k8s/umc/compare/v0.62.6...v0.62.7) (2026-12-08)
 
 
