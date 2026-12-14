@@ -19,7 +19,7 @@ include:
 
   # Copy the pinned upstream Traefik image into the registry that helm/umc-server pulls from.
   # Renovate bumps this pin together with proxy.image.tag (Traefik group in renovate.json5).
-  - component: "$CI_SERVER_FQDN/univention/dev/tooling/ci-components/mirror-image@2.30.0"
+  - component: "$CI_SERVER_FQDN/univention/dev/tooling/ci-components/mirror-image@2.31.0"
     inputs:
       # Traefik Labs' own build. Docker republishes library/traefik tags under new digests, which the mirror refuses.
       source: "ghcr.io/traefik/traefik"
