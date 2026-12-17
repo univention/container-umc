@@ -5,7 +5,7 @@
 # Global variables
 
 ARG UCS_BASE_IMAGE=gitregistry.knut.univention.de/univention/dev/projects/ucs-base-image/ucs-base-python
-ARG UCS_BASE_IMAGE_TAG=5.2.7-build.20261203@sha256:7aed0e07e3635be2bcb4edf38387e99d2c6523c4c8c84dd89a2b3d63b15a8d10
+ARG UCS_BASE_IMAGE_TAG=5.2.8-build.20261217@sha256:b37621027f764dfd12b1aec31f0294e65506d65f86441d90c30811fd681cb8d1
 ARG SSSD_VERSION=2.10.2
 ARG SSSD_SHA256=e8aa5e6b48ae465bea7064048715ce7e9c53b50ec6a9c69304f59e0d35be40ff
 ARG SSSD_URL=https://github.com/SSSD/sssd/releases/download/${SSSD_VERSION}/sssd-${SSSD_VERSION}.tar.gz
